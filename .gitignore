@@ -1,0 +1,20 @@
+
+# macOS system files
+.DS_Store
+
+# Local VS Code settings
+.vscode/
+
+# Environment variables
+.env
+.env.*
+
+# Python environment
+.venv/
+__pycache__/
+
+# Log files
+*.log
+
+# Raw datasets
+csv_files/
